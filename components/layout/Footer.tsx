@@ -127,7 +127,10 @@ export default function Footer() {
             © {new Date().getFullYear()} UAB „ES4B" · maxy.lt · Visos teisės saugomos
           </p>
           <p className="text-xs text-[#86868B]">
-            AI sprendimai verslui · Kaunas, Lietuva
+            <Link href="/privatumas" className="hover:text-[#1D1D1F] underline underline-offset-2">
+              Privatumo politika
+            </Link>
+            {" "}·{" "}AI sprendimai verslui · Kaunas, Lietuva
           </p>
         </div>
       </div>
