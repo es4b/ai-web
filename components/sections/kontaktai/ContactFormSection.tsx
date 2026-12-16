@@ -109,6 +109,8 @@ export default function ContactFormSection() {
   const [errors, setErrors] = useState<FormErrors>({});
   const [touched, setTouched] = useState<Partial<Record<keyof FormData, boolean>>>({});
   const [status, setStatus] = useState<Status>("idle");
+  const [sentName, setSentName] = useState("");
+  const [honeypot, setHoneypot] = useState(""); // botų spąstai: žmogus šio lauko nemato
 
   const set = (key: keyof FormData) => (
     e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>
@@ -139,15 +141,19 @@ export default function ContactFormSection() {
     if (Object.keys(errs).length > 0) return;
 
     setStatus("loading");
-    // Mock submit — replace with real API call
-    await new Promise((r) => setTimeout(r, 1800));
-    // Simulate 95% success rate
-    if (Math.random() > 0.05) {
+    try {
+      const res = await fetch("/api/contact", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ ...form, website: honeypot }),
+      });
+      if (!res.ok) throw new Error(String(res.status));
+      setSentName(form.name.trim().split(/\s+/)[0] ?? "");
       setStatus("success");
       setForm(INIT);
       setTouched({});
       setErrors({});
-    } else {
+    } catch {
       setStatus("error");
     }
   };
@@ -167,7 +173,7 @@ export default function ContactFormSection() {
           Žinutė išsiųsta sėkmingai
         </h2>
         <p className="text-[#6E6E73] max-w-sm leading-relaxed mb-8">
-          Ačiū, {form.name || ""}! Jūsų užklausa gauta. Susisieksime per
+          Ačiū{sentName ? `, ${sentName}` : ""}! Jūsų užklausa gauta. Susisieksime per
           24 darbo valandas el. paštu arba telefonu.
         </p>
         <button
@@ -195,7 +201,7 @@ export default function ContactFormSection() {
         >
           <AlertCircle size={16} className="text-[#FF3B30] flex-shrink-0 mt-0.5" />
           <div>
-            <p className="text-sm font-semibold text-[#1D1D1F]">Nepavyko išsiųsti žinutės</p>
+            <p className="text-sm font-semibold text-[#1D1D1F]">Žinutė nebuvo išsiųsta</p>
             <p className="text-xs text-[#6E6E73] mt-0.5">
               Bandykite dar kartą arba rašykite tiesiai:{" "}
               <a href="mailto:info@es4b.lt" className="text-[#0071E3]">info@es4b.lt</a>
@@ -205,6 +211,19 @@ export default function ContactFormSection() {
       )}
 
       <form onSubmit={handleSubmit} noValidate className="flex flex-col gap-5">
+        <div aria-hidden className="absolute -left-[9999px] h-0 w-0 overflow-hidden">
+          <label>
+            Svetainė (nepildyti)
+            <input
+              type="text"
+              name="website"
+              tabIndex={-1}
+              autoComplete="off"
+              value={honeypot}
+              onChange={(e) => setHoneypot(e.target.value)}
+            />
+          </label>
+        </div>
         {/* Row: name + company */}
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
           <div>
@@ -347,9 +366,12 @@ export default function ContactFormSection() {
               </div>
             </div>
             <span className="text-xs text-[#6E6E73] leading-relaxed">
-              Sutinku, kad UAB „ES4B" apdorotų mano pateiktus asmens duomenis
-              kontaktui ir pasiūlymų teikimui. Savo sutikimą galiu atšaukti
-              bet kuriuo metu rašydamas(-a) el. paštu{" "}
+              Sutinku, kad UAB „ES4B&ldquo; apdorotų mano pateiktus asmens duomenis
+              atsakymui į užklausą ir pasiūlymų teikimui. Susipažinau su{" "}
+              <a href="/privatumas" target="_blank" className="text-[#0071E3] underline">
+                privatumo politika
+              </a>
+              . Sutikimą galiu atšaukti bet kada rašydamas(-a){" "}
               <a href="mailto:info@es4b.lt" className="text-[#0071E3]">info@es4b.lt</a>.
             </span>
           </label>
