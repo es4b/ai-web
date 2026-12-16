@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { motion } from "framer-motion";
 import Link from "next/link";
+import PageHero from "@/components/ui/PageHero";
 import {
   MessageSquare, BarChart2, FileText, ShoppingCart,
   Megaphone, LineChart, Settings, Sparkles,
@@ -40,14 +41,13 @@ function ServiceCard({ anchor, active, onActivate }: {
         "group relative flex flex-col items-center justify-center gap-3",
         "rounded-2xl border px-3 py-5 text-center",
         "transition-all duration-200 ease-out cursor-pointer",
-        "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1D1D1F] focus-visible:ring-offset-2",
+        "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-black/50",
         active
-          ? "bg-[#1D1D1F] border-[#1D1D1F]"
+          ? "bg-white border-white"
           : [
-              "bg-white border-[#E5E5E5]",
+              "bg-white/10 border-white/20 backdrop-blur-sm",
               "hover:-translate-y-px",
-              "hover:border-[#C7C7CC]",
-              "hover:shadow-[0_4px_16px_rgba(0,0,0,0.06)]",
+              "hover:bg-white/15 hover:border-white/40",
             ].join(" "),
       ].join(" ")}
     >
@@ -56,13 +56,13 @@ function ServiceCard({ anchor, active, onActivate }: {
         strokeWidth={1.75}
         className={[
           "flex-shrink-0 transition-colors duration-200",
-          active ? "text-white" : "text-[#1D1D1F]",
+          active ? "text-[#1D1D1F]" : "text-white",
         ].join(" ")}
       />
       <span
         className={[
           "text-[13px] font-medium leading-snug line-clamp-2 transition-colors duration-200",
-          active ? "text-white" : "text-[#3A3A3C]",
+          active ? "text-[#1D1D1F]" : "text-white/85",
         ].join(" ")}
       >
         {anchor.label}
@@ -75,8 +75,8 @@ export default function ServicesHeroSection() {
   const [active, setActive] = useState<string | null>(null);
 
   return (
-    <section className="bg-[#FAFAFA] pt-32 pb-14 md:pt-44 md:pb-18 border-b border-[#E5E5E7]">
-      <div className="max-w-7xl mx-auto px-5 md:px-8">
+    <PageHero className="pt-16 pb-14 md:pt-28 md:pb-[72px]">
+      <div>
 
         {/* Intro */}
         <motion.div
@@ -85,13 +85,13 @@ export default function ServicesHeroSection() {
           transition={{ duration: 0.5, ease: "easeOut" }}
           className="max-w-2xl mb-10"
         >
-          <p className="text-xs text-[#0071E3] font-semibold tracking-widest uppercase mb-3">
+          <p className="text-xs text-[#6CB4FF] font-semibold tracking-widest uppercase mb-3">
             Paslaugos
           </p>
-          <h1 className="text-4xl md:text-5xl lg:text-[56px] font-bold text-[#1D1D1F] tracking-tight leading-[1.08] mb-4 text-balance">
+          <h1 className="text-4xl md:text-5xl lg:text-[56px] font-bold text-white tracking-tight leading-[1.08] mb-4 text-balance">
             AI sprendimai kiekvienam verslo procesui
           </h1>
-          <p className="text-lg text-[#6E6E73] leading-relaxed">
+          <p className="text-lg text-[#AAAAAA] leading-relaxed">
             Automatizuojame pardavimus, klientų aptarnavimą, dokumentų valdymą ir
             vidinius procesus. Kiekvienas sprendimas — pritaikytas Jūsų verslo
             specifikai, integruotas su esamomis sistemomis.
@@ -117,6 +117,6 @@ export default function ServicesHeroSection() {
         </motion.nav>
 
       </div>
-    </section>
+    </PageHero>
   );
 }
