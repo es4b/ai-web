@@ -16,12 +16,12 @@ const navLinks = [
 ];
 
 export default function Header() {
-  const [menuOpen, setMenuOpen] = useState(false);
   const pathname = usePathname();
-
-  useEffect(() => {
-    setMenuOpen(false);
-  }, [pathname]);
+  // Meniu laikomas atidarytu tik puslapyje, kuriame jį atidarė, todėl pereinant kitur jis užsidaro pats.
+  const [openOn, setOpenOn] = useState<string | null>(null);
+  const menuOpen = openOn === pathname;
+  const setMenuOpen = (update: (v: boolean) => boolean) =>
+    setOpenOn(update(menuOpen) ? pathname : null);
 
   useEffect(() => {
     document.body.style.overflow = menuOpen ? "hidden" : "";
