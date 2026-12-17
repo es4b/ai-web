@@ -66,7 +66,7 @@ export default function B2BPositionSection() {
             transition={{ duration: 0.5, ease: "easeOut", delay: 0.1 }}
           >
             <div className="bg-white rounded-3xl border border-[#E5E5E7] p-8">
-              <p className="text-xs font-semibold text-[#86868B] uppercase tracking-widest mb-6">
+              <p className="text-xs font-semibold text-[#6E6E73] uppercase tracking-widest mb-6">
                 Sektoriai, kuriuose turime patirtį
               </p>
               <div className="flex flex-col gap-3 mb-8">
@@ -76,7 +76,7 @@ export default function B2BPositionSection() {
                     className="flex items-center justify-between py-3 border-b border-[#F5F5F7] last:border-0"
                   >
                     <span className="text-sm font-medium text-[#1D1D1F]">{s.name}</span>
-                    <span className="text-xs text-[#86868B] bg-[#F5F5F7] px-2.5 py-1 rounded-full font-medium">
+                    <span className="text-xs text-[#6E6E73] bg-[#F5F5F7] px-2.5 py-1 rounded-full font-medium">
                       {s.count}
                     </span>
                   </div>
@@ -92,7 +92,7 @@ export default function B2BPositionSection() {
                 ].map((s) => (
                   <div key={s.label} className="text-center">
                     <p className="text-2xl font-bold text-[#1D1D1F] mb-0.5">{s.value}</p>
-                    <p className="text-xs text-[#86868B]">{s.label}</p>
+                    <p className="text-xs text-[#6E6E73]">{s.label}</p>
                   </div>
                 ))}
               </div>

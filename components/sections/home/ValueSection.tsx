@@ -51,7 +51,7 @@ export default function ValueSection() {
             transition={{ duration: 0.5, ease: "easeOut" }}
             className="bg-white rounded-2xl border border-[#E5E5E7] p-8"
           >
-            <p className="text-xs font-semibold tracking-widest uppercase text-[#86868B] mb-6">
+            <p className="text-xs font-semibold tracking-widest uppercase text-[#6E6E73] mb-6">
               Dabar
             </p>
             <ul className="flex flex-col gap-4">

@@ -67,9 +67,28 @@ export const metadata: Metadata = {
     },
   },
   icons: {
-    icon: "/favicon.ico",
-    shortcut: "/favicon-16x16.png",
+    icon: [
+      { url: "/favicon.ico" },
+      { url: "/favicon-32x32.png", sizes: "32x32", type: "image/png" },
+      { url: "/favicon-16x16.png", sizes: "16x16", type: "image/png" },
+    ],
     apple: "/apple-touch-icon.png",
+  },
+};
+
+const orgJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  name: "UAB ES4B",
+  alternateName: "MAXY.LT",
+  url: "https://maxy.lt",
+  logo: "https://maxy.lt/images/logo.png",
+  email: "info@es4b.lt",
+  address: {
+    "@type": "PostalAddress",
+    streetAddress: "K. Petrausko g. 26-221",
+    addressLocality: "Kaunas",
+    addressCountry: "LT",
   },
 };
 
@@ -81,6 +100,10 @@ export default function RootLayout({
   return (
     <html lang="lt" className={`${inter.variable} h-full antialiased`}>
       <body className="min-h-full flex flex-col bg-white text-[#1D1D1F]">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(orgJsonLd) }}
+        />
         <Header />
         <main className="flex-1">{children}</main>
         <Footer />

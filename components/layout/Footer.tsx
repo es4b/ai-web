@@ -38,18 +38,18 @@ export default function Footer() {
                 href="tel:+37065500052"
                 className="flex items-center gap-2.5 text-sm text-[#6E6E73] hover:text-[#0071E3] transition-colors group"
               >
-                <Phone size={14} className="text-[#86868B] group-hover:text-[#0071E3] transition-colors flex-shrink-0" />
+                <Phone size={14} className="text-[#6E6E73] group-hover:text-[#0071E3] transition-colors flex-shrink-0" />
                 +370 655 00052
               </a>
               <a
                 href="mailto:info@es4b.lt"
                 className="flex items-center gap-2.5 text-sm text-[#6E6E73] hover:text-[#0071E3] transition-colors group"
               >
-                <Mail size={14} className="text-[#86868B] group-hover:text-[#0071E3] transition-colors flex-shrink-0" />
+                <Mail size={14} className="text-[#6E6E73] group-hover:text-[#0071E3] transition-colors flex-shrink-0" />
                 info@es4b.lt
               </a>
               <div className="flex items-start gap-2.5 text-sm text-[#6E6E73]">
-                <MapPin size={14} className="text-[#86868B] flex-shrink-0 mt-0.5" />
+                <MapPin size={14} className="text-[#6E6E73] flex-shrink-0 mt-0.5" />
                 <span>K. Petrausko g. 26-221,<br />Kaunas, Lietuva</span>
               </div>
             </div>
@@ -99,14 +99,9 @@ export default function Footer() {
               Rekvizitai
             </h3>
             <div className="flex flex-col gap-2 text-sm text-[#6E6E73] mb-8">
-              <p><span className="text-[#86868B]">UAB</span> ES4B</p>
-              <p><span className="text-[#86868B]">Kodas:</span> 300892538</p>
-              <p><span className="text-[#86868B]">PVM:</span> LT100003837615</p>
-              <p className="pt-2 border-t border-[#E5E5E7]">
-                <span className="text-[#86868B]">Bankas:</span> Swedbank
-              </p>
-              <p><span className="text-[#86868B]">B.k.:</span> 73000</p>
-              <p className="font-mono text-xs tracking-tight">LT287300010101810170</p>
+              <p><span className="text-[#6E6E73]">UAB</span> ES4B</p>
+              <p><span className="text-[#6E6E73]">Kodas:</span> 300892538</p>
+              <p><span className="text-[#6E6E73]">PVM:</span> LT100003837615</p>
             </div>
 
             <Link
@@ -123,10 +118,10 @@ export default function Footer() {
       {/* Bottom bar */}
       <div className="border-t border-[#E5E5E7]">
         <div className="max-w-7xl mx-auto px-5 md:px-8 py-5 flex flex-col sm:flex-row items-center justify-between gap-3">
-          <p className="text-xs text-[#86868B]">
-            © {new Date().getFullYear()} UAB „ES4B" · maxy.lt · Visos teisės saugomos
+          <p className="text-xs text-[#6E6E73]">
+            © {new Date().getFullYear()} UAB „ES4B&ldquo; · maxy.lt · Visos teisės saugomos
           </p>
-          <p className="text-xs text-[#86868B]">
+          <p className="text-xs text-[#6E6E73]">
             <Link href="/privatumas" className="hover:text-[#1D1D1F] underline underline-offset-2">
               Privatumo politika
             </Link>

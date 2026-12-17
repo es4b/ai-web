@@ -3,7 +3,6 @@
 import { motion } from "framer-motion";
 import {
   Phone, Mail, MapPin, Clock, Building2,
-  CreditCard, Landmark,
 } from "lucide-react";
 
 export default function ContactInfoSection() {
@@ -18,7 +17,7 @@ export default function ContactInfoSection() {
         transition={{ duration: 0.5, ease: "easeOut" }}
         className="bg-[#FBFBFB] rounded-3xl border border-[#E5E5E7] p-7"
       >
-        <p className="text-xs font-semibold text-[#86868B] uppercase tracking-widest mb-5">
+        <p className="text-xs font-semibold text-[#6E6E73] uppercase tracking-widest mb-5">
           Kontaktai
         </p>
         <div className="flex flex-col gap-4">
@@ -30,7 +29,7 @@ export default function ContactInfoSection() {
               <Phone size={15} className="text-[#0071E3]" />
             </div>
             <div>
-              <p className="text-xs text-[#86868B] mb-0.5">Telefonas</p>
+              <p className="text-xs text-[#6E6E73] mb-0.5">Telefonas</p>
               <p className="text-sm font-semibold text-[#1D1D1F] group-hover:text-[#0071E3] transition-colors">
                 +370 655 00052
               </p>
@@ -45,7 +44,7 @@ export default function ContactInfoSection() {
               <Mail size={15} className="text-[#0071E3]" />
             </div>
             <div>
-              <p className="text-xs text-[#86868B] mb-0.5">El. paštas</p>
+              <p className="text-xs text-[#6E6E73] mb-0.5">El. paštas</p>
               <p className="text-sm font-semibold text-[#1D1D1F] group-hover:text-[#0071E3] transition-colors">
                 info@es4b.lt
               </p>
@@ -57,7 +56,7 @@ export default function ContactInfoSection() {
               <MapPin size={15} className="text-[#0071E3]" />
             </div>
             <div>
-              <p className="text-xs text-[#86868B] mb-0.5">Adresas</p>
+              <p className="text-xs text-[#6E6E73] mb-0.5">Adresas</p>
               <p className="text-sm font-semibold text-[#1D1D1F] leading-snug">
                 K. Petrausko g. 26-221<br />
                 LT-44156 Kaunas, Lietuva
@@ -70,7 +69,7 @@ export default function ContactInfoSection() {
               <Clock size={15} className="text-[#0071E3]" />
             </div>
             <div>
-              <p className="text-xs text-[#86868B] mb-0.5">Darbo laikas</p>
+              <p className="text-xs text-[#6E6E73] mb-0.5">Darbo laikas</p>
               <p className="text-sm font-semibold text-[#1D1D1F]">
                 Pr–Pt, 8:00–17:00
               </p>
@@ -87,7 +86,7 @@ export default function ContactInfoSection() {
         transition={{ duration: 0.5, ease: "easeOut", delay: 0.08 }}
         className="bg-[#FBFBFB] rounded-3xl border border-[#E5E5E7] p-7"
       >
-        <p className="text-xs font-semibold text-[#86868B] uppercase tracking-widest mb-5">
+        <p className="text-xs font-semibold text-[#6E6E73] uppercase tracking-widest mb-5">
           Rekvizitai
         </p>
         <div className="flex flex-col gap-4">
@@ -97,51 +96,17 @@ export default function ContactInfoSection() {
             </div>
             <div className="flex flex-col gap-1.5">
               <div>
-                <p className="text-xs text-[#86868B]">Pavadinimas</p>
+                <p className="text-xs text-[#6E6E73]">Pavadinimas</p>
                 <p className="text-sm font-semibold text-[#1D1D1F]">UAB &bdquo;ES4B&ldquo;</p>
               </div>
               <div>
-                <p className="text-xs text-[#86868B]">Įmonės kodas</p>
+                <p className="text-xs text-[#6E6E73]">Įmonės kodas</p>
                 <p className="text-sm font-mono font-semibold text-[#1D1D1F]">300892538</p>
               </div>
               <div>
-                <p className="text-xs text-[#86868B]">PVM mokėtojo kodas</p>
+                <p className="text-xs text-[#6E6E73]">PVM mokėtojo kodas</p>
                 <p className="text-sm font-mono font-semibold text-[#1D1D1F]">LT100003837615</p>
               </div>
-            </div>
-          </div>
-
-          <div className="h-px bg-[#E5E5E7]" />
-
-          <div className="flex items-start gap-3.5">
-            <div className="w-9 h-9 rounded-xl bg-[#F5F5F7] flex items-center justify-center flex-shrink-0">
-              <Landmark size={15} className="text-[#6E6E73]" />
-            </div>
-            <div className="flex flex-col gap-1.5">
-              <div>
-                <p className="text-xs text-[#86868B]">Bankas</p>
-                <p className="text-sm font-semibold text-[#1D1D1F]">AB bankas SWEDBANK</p>
-              </div>
-              <div>
-                <p className="text-xs text-[#86868B]">Banko kodas</p>
-                <p className="text-sm font-mono font-semibold text-[#1D1D1F]">73000</p>
-              </div>
-              <div>
-                <p className="text-xs text-[#86868B]">Sąskaitos numeris</p>
-                <p className="text-sm font-mono font-semibold text-[#1D1D1F] tracking-tight">
-                  LT28 7300 0101 0181 0170
-                </p>
-              </div>
-            </div>
-          </div>
-
-          <div className="flex items-center gap-3.5">
-            <div className="w-9 h-9 rounded-xl bg-[#F5F5F7] flex items-center justify-center flex-shrink-0">
-              <CreditCard size={15} className="text-[#6E6E73]" />
-            </div>
-            <div>
-              <p className="text-xs text-[#86868B]">SWIFT/BIC</p>
-              <p className="text-sm font-mono font-semibold text-[#1D1D1F]">HABALT22</p>
             </div>
           </div>
         </div>

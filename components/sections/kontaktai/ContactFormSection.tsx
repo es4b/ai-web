@@ -99,7 +99,7 @@ function FieldError({ msg }: { msg?: string }) {
 }
 
 const inputBase =
-  "w-full px-4 py-3 rounded-xl border bg-white text-sm text-[#1D1D1F] placeholder-[#86868B] outline-none transition-colors duration-150 focus:ring-2 focus:ring-[#0071E3]/20";
+  "w-full px-4 py-3 rounded-xl border bg-white text-sm text-[#1D1D1F] placeholder-[#6E6E73] outline-none transition-colors duration-150 focus:ring-2 focus:ring-[#0071E3]/20";
 const inputNormal = `${inputBase} border-[#E5E5E7] focus:border-[#0071E3]`;
 const inputErr = `${inputBase} border-[#FF3B30]/50 focus:border-[#FF3B30] focus:ring-[#FF3B30]/10`;
 
@@ -332,7 +332,7 @@ export default function ContactFormSection() {
           />
           <div className="flex items-center justify-between mt-1">
             <FieldError msg={touched.message ? errors.message : undefined} />
-            <span className={`text-xs ml-auto ${form.message.length < 20 ? "text-[#86868B]" : "text-[#34C759]"}`}>
+            <span className={`text-xs ml-auto ${form.message.length < 20 ? "text-[#6E6E73]" : "text-[#34C759]"}`}>
               {form.message.length} / 20 min.
             </span>
           </div>

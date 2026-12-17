@@ -29,7 +29,7 @@ export default function AboutHeroSection() {
             Mes kuriame AI, kuris dirba už Jūsų verslą
           </h1>
           <p className="text-lg md:text-xl text-[#AAAAAA] leading-relaxed mb-10 max-w-2xl">
-            UAB „ES4B" — B2B dirbtinio intelekto sprendimų įmonė.
+            UAB „ES4B&ldquo; — B2B dirbtinio intelekto sprendimų įmonė.
             Jau 18 metų automatizuojame verslo procesus, kad Jūsų komanda galėtų susikoncentruoti
             į tai, kas iš tikrųjų svarbu: augimą, klientus ir strategiją.
           </p>

@@ -52,7 +52,7 @@ export default function ServiceBlock({
             transition={{ duration: 0.5, ease: "easeOut" }}
           >
             <div className="flex items-center gap-3 mb-6">
-              <span className="text-xs font-bold text-[#86868B] tracking-widest">
+              <span className="text-xs font-bold text-[#6E6E73] tracking-widest">
                 {String(index).padStart(2, "0")}
               </span>
               <div
@@ -101,7 +101,7 @@ export default function ServiceBlock({
             className="flex flex-col gap-6"
           >
             <div className="bg-white rounded-2xl border border-[#E5E5E7] p-7">
-              <p className="text-xs font-semibold text-[#86868B] uppercase tracking-widest mb-5">
+              <p className="text-xs font-semibold text-[#6E6E73] uppercase tracking-widest mb-5">
                 Verslo nauda
               </p>
               <ul className="flex flex-col gap-3.5">
@@ -123,7 +123,7 @@ export default function ServiceBlock({
                   <p className="text-2xl font-bold tracking-tight mb-1" style={{ color: iconColor }}>
                     {m.value}
                   </p>
-                  <p className="text-[10px] text-[#86868B] font-medium leading-tight">{m.label}</p>
+                  <p className="text-[10px] text-[#6E6E73] font-medium leading-tight">{m.label}</p>
                 </div>
               ))}
             </div>

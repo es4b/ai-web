@@ -47,7 +47,7 @@ export default function HeroSection() {
             style={{ color: "#AAAAAA" }}
           >
             Diegiame dirbtinio intelekto sprendimus, kurie automatizuoja
-            verslo sprocesus, mažina kaštus ir leidžia Jūsų komandai
+            verslo procesus, mažina kaštus ir leidžia Jūsų komandai
             susikoncentruoti į strateginę veiklą.
           </motion.p>
 

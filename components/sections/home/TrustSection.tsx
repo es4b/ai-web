@@ -39,7 +39,7 @@ export default function TrustSection() {
           whileInView={{ opacity: 1 }}
           viewport={{ once: true }}
           transition={{ duration: 0.5 }}
-          className="text-center text-xs text-[#86868B] font-semibold tracking-widest uppercase mb-12"
+          className="text-center text-xs text-[#6E6E73] font-semibold tracking-widest uppercase mb-12"
         >
           Įrodyti rezultatai B2B projektuose
         </motion.p>
@@ -63,7 +63,7 @@ export default function TrustSection() {
                   {item.value}
                 </p>
                 <p className="text-sm font-semibold text-[#1D1D1F] mb-1">{item.label}</p>
-                <p className="text-xs text-[#86868B] leading-relaxed">{item.desc}</p>
+                <p className="text-xs text-[#6E6E73] leading-relaxed">{item.desc}</p>
               </motion.div>
             );
           })}
