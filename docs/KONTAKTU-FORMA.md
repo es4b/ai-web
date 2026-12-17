@@ -2,8 +2,8 @@
 
 Iki šiol `maxy.lt` kontaktų forma **nieko nesiuntė**: ji tik imitavo „išsiųsta“, o užklausos dingdavo. Dabar forma siunčia tikrą laišką per SMTP. Be pašto nustatymų ji sąžiningai parodo klaidą (API atsako 503), todėl nieko netylom nepameta.
 
-## 1. Pirmiausia pasakyk
-Kur ir kaip dabar talpinama `maxy.lt`? (Coolify, kitas serveris, Vercel ar kt.) Svetainės nėra `cloudinfra/products`, todėl nežinau, kaip ji diegiama. Nuo to priklauso, kur dedami kintamieji ir kaip išleidžiama nauja versija.
+## 1. Dabartinė būklė (skubu)
+Svetainė diegiama automatiškai iš GitHub `es4b/ai-web`, šakos `main`. Šios pakeitimai jau gyvi: `https://maxy.lt/privatumas` atsidaro, `POST /api/contact` atsako. Kadangi `SMTP_*` kintamųjų dar nėra, **forma gyvai rodo klaidą** („Žinutė nebuvo išsiųsta“ ir adresą info@es4b.lt). Užklausų neprarandame tyliai, bet pirkėjai turi rašyti rankomis. Reikia kuo greičiau nustatyti kintamuosius ten, kur svetainė veikia (žemiau).
 
 ## 2. Aplinkos kintamieji svetainės procese
 | Kintamasis | Reikšmė | Privalomas |
