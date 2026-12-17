@@ -3,6 +3,7 @@ import { motion } from "framer-motion";
 import ContactHeroSection from "@/components/sections/kontaktai/ContactHeroSection";
 import ContactFormSection from "@/components/sections/kontaktai/ContactFormSection";
 import ContactInfoSection from "@/components/sections/kontaktai/ContactInfoSection";
+import NextStepsSection from "@/components/sections/kontaktai/NextStepsSection";
 
 export const metadata: Metadata = {
   title: "Kontaktai — Susisiekite su UAB ES4B",
@@ -42,6 +43,8 @@ export default function KontaktaiPage() {
           </div>
         </div>
       </section>
+
+      <NextStepsSection />
 
       {/* Bottom CTA strip */}
       <section className="bg-[#FBFBFB] border-t border-[#E5E5E7] py-12">

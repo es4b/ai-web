@@ -5,6 +5,7 @@ import ServicesPreviewSection from "@/components/sections/home/ServicesPreviewSe
 import ValueSection from "@/components/sections/home/ValueSection";
 import ProcessSection from "@/components/sections/home/ProcessSection";
 import WhyUsSection from "@/components/sections/home/WhyUsSection";
+import FaqSection from "@/components/sections/home/FaqSection";
 import CtaSection from "@/components/sections/home/CtaSection";
 
 export const metadata: Metadata = {
@@ -41,6 +42,7 @@ export default function HomePage() {
       <ValueSection />
       <ProcessSection />
       <WhyUsSection />
+      <FaqSection />
       <CtaSection />
     </>
   );
